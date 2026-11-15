@@ -1,9 +1,10 @@
 {
- "updatedAt": "2026-11-05T10:55:58Z",
+ "updatedAt": "2026-11-15T16:05:59Z",
  "timezone": "Asia/Taipei",
  "source": "ccusage",
  "days": [
   {
+   "date": "2025-12-09",
    "input": 99645,
    "output": 12910,
    "cacheWrite": 0,
@@ -12,9 +13,9 @@
    "models": [
     "gemini-2.5-pro"
    ],
-   "date": "2025-12-09",
    "agents": [
     {
+     "agent": "gemini",
      "input": 99645,
      "output": 12910,
      "cacheWrite": 0,
@@ -22,12 +23,12 @@
      "total": 528129,
      "models": [
       "gemini-2.5-pro"
-     ],
-     "agent": "gemini"
+     ]
     }
    ]
   },
   {
+   "date": "2025-12-10",
    "input": 164366,
    "output": 9362,
    "cacheWrite": 0,
@@ -37,9 +38,9 @@
     "gemini-2.5-flash",
     "gemini-2.5-pro"
    ],
-   "date": "2025-12-10",
    "agents": [
     {
+     "agent": "gemini",
      "input": 164366,
      "output": 9362,
      "cacheWrite": 0,
@@ -48,12 +49,12 @@
      "models": [
       "gemini-2.5-pro",
       "gemini-2.5-flash"
-     ],
-     "agent": "gemini"
+     ]
     }
    ]
   },
   {
+   "date": "2026-05-10",
    "input": 245490,
    "output": 26106,
    "cacheWrite": 0,
@@ -64,9 +65,9 @@
     "gemini-3-flash-preview",
     "gemini-3.1-pro-preview"
    ],
-   "date": "2026-05-10",
    "agents": [
     {
+     "agent": "gemini",
      "input": 245490,
      "output": 26106,
      "cacheWrite": 0,
@@ -76,12 +77,12 @@
       "gemini-2.5-flash",
       "gemini-3-flash-preview",
       "gemini-3.1-pro-preview"
-     ],
-     "agent": "gemini"
+     ]
     }
    ]
   },
   {
+   "date": "2026-05-14",
    "input": 213447,
    "output": 25439,
    "cacheWrite": 0,
@@ -91,9 +92,9 @@
     "gemini-3-flash-preview",
     "gemini-3.1-pro-preview"
    ],
-   "date": "2026-05-14",
    "agents": [
     {
+     "agent": "gemini",
      "input": 213447,
      "output": 25439,
      "cacheWrite": 0,
@@ -102,12 +103,12 @@
      "models": [
       "gemini-3-flash-preview",
       "gemini-3.1-pro-preview"
-     ],
-     "agent": "gemini"
+     ]
     }
    ]
   },
   {
+   "date": "2026-05-21",
    "input": 150112,
    "output": 9342,
    "cacheWrite": 0,
@@ -117,9 +118,9 @@
     "gemini-3-flash-preview",
     "gemini-3.1-pro-preview"
    ],
-   "date": "2026-05-21",
    "agents": [
     {
+     "agent": "gemini",
      "input": 150112,
      "output": 9342,
      "cacheWrite": 0,
@@ -128,12 +129,12 @@
      "models": [
       "gemini-3-flash-preview",
       "gemini-3.1-pro-preview"
-     ],
-     "agent": "gemini"
+     ]
     }
    ]
   },
   {
+   "date": "2026-06-17",
    "input": 314016,
    "output": 50946,
    "cacheWrite": 0,
@@ -142,9 +143,9 @@
    "models": [
     "gemini-3-flash-preview"
    ],
-   "date": "2026-06-17",
    "agents": [
     {
+     "agent": "gemini",
      "input": 314016,
      "output": 50946,
      "cacheWrite": 0,
@@ -152,12 +153,12 @@
      "total": 3405890,
      "models": [
       "gemini-3-flash-preview"
-     ],
-     "agent": "gemini"
+     ]
     }
    ]
   },
   {
+   "date": "2026-06-23",
    "input": 3400605,
    "output": 66194,
    "cacheWrite": 0,
@@ -166,9 +167,9 @@
    "models": [
     "gemini-3.5-flash-medium"
    ],
-   "date": "2026-06-23",
    "agents": [
     {
+     "agent": "antigravity",
      "input": 3400605,
      "output": 66194,
      "cacheWrite": 0,
@@ -176,12 +177,12 @@
      "total": 19190944,
      "models": [
       "gemini-3.5-flash-medium"
-     ],
-     "agent": "antigravity"
+     ]
     }
    ]
   },
   {
+   "date": "2026-06-26",
    "input": 225134,
    "output": 30677,
    "cacheWrite": 0,
@@ -190,9 +191,9 @@
    "models": [
     "gemini-3.5-flash-medium"
    ],
-   "date": "2026-06-26",
    "agents": [
     {
+     "agent": "antigravity",
      "input": 225134,
      "output": 30677,
      "cacheWrite": 0,
@@ -200,8 +201,31 @@
      "total": 560834,
      "models": [
       "gemini-3.5-flash-medium"
-     ],
-     "agent": "antigravity"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-11-13",
+   "input": 2,
+   "output": 1979,
+   "cacheWrite": 34815,
+   "cacheRead": 45778,
+   "total": 82574,
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "agents": [
+    {
+     "agent": "claude",
+     "input": 2,
+     "output": 1979,
+     "cacheWrite": 34815,
+     "cacheRead": 45778,
+     "total": 82574,
+     "models": [
+      "claude-opus-5-5"
+     ]
     }
    ]
   }
