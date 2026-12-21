@@ -39,5 +39,4 @@ video: https://youtu.be/4grSOAJF_0o
 
 ## 成果
 
-- 完成正片、3 分鐘作品介紹影片（[觀看](https://youtu.be/BlSi-lY18ak)）與作品說明書，三人組隊報名
-- 本屆共 326 隊參賽，這件作品沒有得獎
+- 完成正片、3 分鐘作品介紹影片（[觀看](https://youtu.be/BlSi-lY18ak)）與作品說明書，三人組隊完成參賽

@@ -39,5 +39,4 @@ No AI image or music generation was used, so the character stays consistent in e
 
 ## Outcome
 
-- Delivered the film, a 3-minute intro video ([watch](https://youtu.be/BlSi-lY18ak)) and the written description; entered as a team of three
-- 326 teams entered this year; this entry did not win an award
+- Delivered the film, a 3-minute intro video ([watch](https://youtu.be/BlSi-lY18ak)) and the written description, and completed the competition as a team of three
