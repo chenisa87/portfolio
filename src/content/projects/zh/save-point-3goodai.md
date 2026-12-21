@@ -6,6 +6,12 @@ tags: [Python, Pillow, numpy, ffmpeg, AI, Claude, 動畫]
 category: 2026 三好AI創新應用競賽
 status: completed
 group: competition
+cover: /projects/save-point-3goodai/cover.webp
+images:
+  - /projects/save-point-3goodai/1-quest.webp
+  - /projects/save-point-3goodai/2-game-over.webp
+  - /projects/save-point-3goodai/3-party.webp
+  - /projects/save-point-3goodai/4-save-slots.webp
 video: https://youtu.be/4grSOAJF_0o
 ---
 
